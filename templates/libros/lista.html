@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Libros</title>
+  <style>
+    /* Estilos simples para que se vea prolijo */
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 24px auto; }
+    h1 { margin-bottom: 12px; }
+    .card { padding: 12px; border: 1px solid #ddd; border-radius: 8px; margin-bottom: 10px; }
+    .muted { color: #666; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <h1>Listado de libros</h1>
+
+  {# Si hay libros en el contexto, los mostramos #}
+  {% if libros %}
+    {# Recorremos cada libro con un bucle for #}
+    {% for libro in libros %}
+      <div class="card">
+        <!-- Mostramos el título del libro -->
+        <strong>{{ libro.titulo }}</strong><br>
+
+        <!-- Mostramos el autor (nombre y apellido) -->
+        <span class="muted">Autor: {{ libro.autor.nombre }} {{ libro.autor.apellido }}</span><br>
+
+        <!-- Solo mostramos la fecha si existe -->
+        {% if libro.fecha_publicacion %}
+          <span class="muted">Publicado: {{ libro.fecha_publicacion }}</span><br>
+        {% endif %}
+
+        <!-- Mostramos si está disponible o no -->
+        <span class="muted">Disponible: {{ libro.disponible|yesno:"Sí,No" }}</span>
+
+        <!-- Si tiene descripción, la mostramos -->
+        {% if libro.descripcion %}
+          <p>{{ libro.descripcion }}</p>
+        {% endif %}
+      </div>
+    {% endfor %}
+  {% else %}
+    <!-- Si no hay libros, mostramos un mensaje -->
+    <p>No hay libros cargados.</p>
+  {% endif %}
+</body>
+</html>

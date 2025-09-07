@@ -1,0 +1,113 @@
+[
+{
+  "model": "autores.autor",
+  "pk": 1,
+  "fields": {
+    "nombre": "Jorge Luis",
+    "apellido": "Borges",
+    "fecha_nacimiento": null
+  }
+},
+{
+  "model": "autores.autor",
+  "pk": 2,
+  "fields": {
+    "nombre": "J.K.",
+    "apellido": "Rowling",
+    "fecha_nacimiento": null
+  }
+},
+{
+  "model": "autores.autor",
+  "pk": 3,
+  "fields": {
+    "nombre": "Sergie",
+    "apellido": "Llaurent",
+    "fecha_nacimiento": null
+  }
+},
+{
+  "model": "autores.autor",
+  "pk": 4,
+  "fields": {
+    "nombre": "Ana",
+    "apellido": "Pérez",
+    "fecha_nacimiento": null
+  }
+},
+{
+  "model": "autores.autor",
+  "pk": 5,
+  "fields": {
+    "nombre": "C. S.",
+    "apellido": "Luis",
+    "fecha_nacimiento": "1928-01-16"
+  }
+},
+{
+  "model": "libros.libro",
+  "pk": 1,
+  "fields": {
+    "titulo": "El Aleph",
+    "descripcion": "",
+    "fecha_publicacion": null,
+    "disponible": true,
+    "autor": 1
+  }
+},
+{
+  "model": "libros.libro",
+  "pk": 2,
+  "fields": {
+    "titulo": "Harry Potter y la piedra filosofal",
+    "descripcion": "",
+    "fecha_publicacion": null,
+    "disponible": true,
+    "autor": 2
+  }
+},
+{
+  "model": "libros.libro",
+  "pk": 3,
+  "fields": {
+    "titulo": "Harry Potter y la cámara secreta",
+    "descripcion": "",
+    "fecha_publicacion": null,
+    "disponible": true,
+    "autor": 2
+  }
+},
+{
+  "model": "libros.libro",
+  "pk": 4,
+  "fields": {
+    "titulo": "El diario de un zombie",
+    "descripcion": "",
+    "fecha_publicacion": null,
+    "disponible": true,
+    "autor": 3
+  }
+},
+{
+  "model": "libros.libro",
+  "pk": 5,
+  "fields": {
+    "titulo": "Aventuras en la selva mágica",
+    "descripcion": "",
+    "fecha_publicacion": null,
+    "disponible": true,
+    "autor": 4
+  }
+},
+{
+  "model": "libros.libro",
+  "pk": 6,
+  "fields": {
+    "titulo": "Las Cronicas de Narnia",
+    "descripcion": "",
+    "fecha_publicacion": null,
+    "disponible": true,
+    "autor": 5
+  }
+}
+]
